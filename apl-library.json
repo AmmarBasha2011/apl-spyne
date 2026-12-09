@@ -1,20 +1,20 @@
 {
-  "name": "spyne",
-  "package": "spyne",
-  "version": "1.0.0",
-  "title": "مكتبة spyne — مكتبة spyne للغة APL للغة APL",
-  "description": "مكتبة spyne للغة APL. كلمات عربية للغة APL تلف حزمة spyne.",
-  "entry": "spyne_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "spyne"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "spyne"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-spyne"
+ "name": "spyne",
+ "package": "spyne",
+ "version": "1.0.0",
+ "title": "مكتبة spyne للغة APL",
+ "description": "مكتبة spyne للغة APL. كلمات عربية للغة APL تلف حزمة spyne.",
+ "entry": "spyne_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "spyne"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "spyne"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-spyne"
 }
