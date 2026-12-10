@@ -3,7 +3,7 @@
  "package": "spyne",
  "version": "1.0.0",
  "title": "مكتبة spyne للغة APL",
- "description": "مكتبة spyne للغة APL. كلمات عربية للغة APL تلف حزمة spyne.",
+ "description": "بناء خدمات RPC بأنماط متعددة بأسماء عربية: البروتوكولات والتطبيقات.",
  "entry": "spyne_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
